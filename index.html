@@ -231,14 +231,36 @@ header .btn{min-height:44px;font-size:16px;padding-inline:18px}
 .list dd{max-width:70ch;color:var(--soft)}
 .kit>div{grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr)}
 .tag{font-size:clamp(21px,1.8vw,26px);letter-spacing:-.02em;line-height:1.25;max-width:none}
+.praise{--p:1;--ink:#0b2226;--soft:#1f474b;--base:#bdebe3;--one:#7fd3c7;--two:#ffdccb;--three:#f3fffb;position:relative;isolation:isolate;overflow:clip;background:var(--base);color:#0b2226}
+.stop{background:#bdebe3}
+.praise::before,.praise::after{content:"";position:absolute;z-index:-1;inset:-35%}
+.praise::before{background:radial-gradient(closest-side at 32% 66%,var(--one),transparent),radial-gradient(closest-side at 50% 34%,var(--three),transparent)}
+.praise::after{background:radial-gradient(27% 33% at 74% 32%,var(--two),transparent)}
+@media(prefers-reduced-motion:no-preference){
+  .praise::before{animation:drift 13s ease-in-out infinite alternate}
+  .praise::after{animation:drift2 17s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate(-3%,2%)}to{transform:translate(4%,-3%) scale(1.06)}}
+  @keyframes drift2{from{transform:translate(3%,-3%)}to{transform:translate(-4%,4%) scale(1.05)}}
+}
+.praise :focus-visible{outline-color:#0b2226}
+.proud{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:44px clamp(36px,5vw,80px);align-items:center}
 .quote{margin:22px 0 0}
-.quote blockquote{margin:0;font-size:clamp(36px,5.4vw,80px);font-weight:600;line-height:1.1;letter-spacing:-.026em;max-width:18ch;text-indent:-.42em;text-wrap:balance}
-.quote figcaption{margin-top:26px;font-size:18px;line-height:1.5;color:var(--soft)}
-.quote a,.award a{display:inline-block;padding-block:9px;font-weight:600;color:var(--mark)}
-.award{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:center;margin-top:clamp(36px,4.5vw,60px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
-.award svg{width:56px;height:56px;color:var(--mark)}
-.award h3{font-size:23px}
-.award p{margin-top:2px;font-size:17px;line-height:1.5;color:var(--soft)}
+.quote blockquote{margin:0;font-size:clamp(38px,5.6vw,84px);font-weight:600;line-height:1.14;letter-spacing:-.026em;max-width:16ch;text-indent:-.42em;text-wrap:balance}
+.quote mark{color:inherit;padding:0 .1em;margin:0 -.1em;border-radius:.14em;background:linear-gradient(var(--go),var(--go)) no-repeat 0 0/calc(var(--p)*100%) 100%}
+.quote figcaption{margin-top:28px;font-size:18px;line-height:1.5;color:var(--soft)}
+.quote a,.award a{display:inline-block;padding-block:9px;font-weight:600}
+.quote a{color:#0b2226}
+.award{padding:clamp(28px,2.6vw,38px);border-radius:26px;background:#0b2226;color:#fff;transform:translateY(calc((1 - var(--p))*36px))}
+.award svg{display:block;width:clamp(96px,9vw,132px);margin:0 0 22px -8px;color:#ffd37a;transform:rotate(calc((1 - var(--p))*-24deg))}
+.award h3{font-size:clamp(25px,2.1vw,31px);line-height:1.18}
+.award p{margin-top:10px;font-size:17px;line-height:1.5;color:#c6d9d8}
+.award a{color:#9fe3d8}
+.tick{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p))}
+@media(max-width:860px){.proud{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1001px) and (min-height:700px) and (prefers-reduced-motion:no-preference){
+  .praise{position:sticky;top:68px;min-height:calc(100svh - 68px);padding-block:40px;display:grid;align-content:center}
+  .stop::after{content:"";display:block;height:60vh}
+}
 .gap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,6vw,92px);align-items:center}
 .gap h2{font-size:clamp(33px,3.5vw,50px)}
 .gap h3{margin-top:28px;font-size:21px}
@@ -369,14 +391,16 @@ footer p{display:flex;align-items:center}
   <p class="note">Drawings, not product screenshots.</p>
 </section>
 
-<section class="band deep" id="praise">
-  <h2 class="tag">Kroolo on working with me</h2>
-  <figure class="quote">
-    <blockquote>“still the one thinking 10 updates ahead of the roadmap”</blockquote>
-    <figcaption>Kroolo’s company page on LinkedIn, May 2026. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7460281010094755840/" target="_blank" rel="noopener">Read the full post</a></figcaption>
-  </figure>
-  <div class="award"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M16 27l-5 16 13-6 13 6-5-16"/><circle cx="24" cy="18" r="13"/><path d="M18.5 18.5l4 4 7.5-8" stroke-linecap="round"/></svg><div><h3>Above and Beyond Award</h3><p>Given to me by Kroolo in May 2025. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7326203956626436096/" target="_blank" rel="noopener">See the award post</a></p></div></div>
-</section>
+<div class="stop"><section class="band praise" id="praise"><div class="proud">
+  <div>
+    <h2 class="tag">Kroolo on working with me</h2>
+    <figure class="quote">
+      <blockquote>“still the one thinking <mark>10 updates ahead</mark> of the roadmap”</blockquote>
+      <figcaption>Kroolo’s company page on LinkedIn, May 2026. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7460281010094755840/" target="_blank" rel="noopener">Read the full post</a></figcaption>
+    </figure>
+  </div>
+  <div class="award"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M16 27l-5 16 13-6 13 6-5-16"/><circle cx="24" cy="18" r="13"/><path class="tick" pathLength="1" d="M18.5 18.5l4 4 7.5-8" stroke-linecap="round"/></svg><h3>Above and Beyond Award</h3><p>Given to me by Kroolo in May 2025.</p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7326203956626436096/" target="_blank" rel="noopener">See the award post</a></div>
+</div></section></div>
 
 <section class="band tint" id="gap">
   <div class="gap">
@@ -658,6 +682,20 @@ footer p{display:flex;align-items:center}
   });
   $('word').onclick = () => choose((area + 1) % areas.length);
   new IntersectionObserver(([e]) => document.querySelector('header').classList.toggle('past', !e.isIntersecting), { rootMargin: '-69px 0px 0px' }).observe($('top'));
+
+  // Quote and award: the highlight follows the scroll
+  const praise = $('praise'), quote = praise.querySelector('blockquote');
+  const held = matchMedia('(min-width:1001px) and (min-height:700px)');
+  const light = () => {
+    const top = praise.parentElement.getBoundingClientRect().top - 68;
+    const p = held.matches ? (innerHeight * .25 - top) / (innerHeight * .7) : (innerHeight * .72 - quote.getBoundingClientRect().top) / (innerHeight * .4);
+    praise.style.setProperty('--p', Math.min(1, Math.max(0, p)).toFixed(3));
+  };
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    light();
+    addEventListener('scroll', light, { passive: true });
+    addEventListener('resize', light);
+  }
 
   const menu = open => { $('links').classList.toggle('open', open); $('menu').setAttribute('aria-expanded', open); };
   $('menu').onclick = () => menu(!$('links').classList.contains('open'));
