@@ -236,11 +236,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bor
 /* AI answers */
 .score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px) clamp(28px,5vw,80px);align-items:center;padding:clamp(24px,4.4vw,68px);border-radius:28px;background:var(--sand)}
 .score h2{font-size:clamp(38px,4.5vw,66px)}
-.rise{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:0 16px}.rise p{font-size:18px;font-weight:600}.rise .go{flex:none;width:clamp(30px,3.6vw,48px);height:auto;margin-bottom:clamp(8px,1.5vw,20px);color:var(--rust)}
-.rise strong{display:block;margin-top:14px;font:500 clamp(48px,5.4vw,78px)/.95 var(--hf);letter-spacing:-.045em;font-variant-numeric:lining-nums}.rise .now strong{font-size:clamp(74px,9.4vw,138px);color:var(--go)}
-.bars{flex:1 0 100%;margin-top:clamp(18px,2vw,28px)}.track{position:relative;height:16px;border-radius:8px;background:#fff;overflow:hidden}.track i{position:absolute;inset:0 auto 0 var(--x);width:var(--w);background:var(--go)}.track .up2{background:var(--oak)}
-.bars ol{display:flex;justify-content:space-between;margin-top:8px;font-size:16px;font-variant-numeric:tabular-nums}
-.figs{grid-column:1/3;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap) clamp(28px,5vw,80px)}.figs div{display:flex;align-items:center;gap:20px;padding-top:22px;border-top:1.5px solid #16302a33}.figs dt{font:500 clamp(44px,4.6vw,66px)/1 var(--hf);letter-spacing:-.04em;font-variant-numeric:lining-nums}.figs dd{line-height:1.35}
+.figs{display:grid}.figs div{display:grid;grid-template-columns:clamp(154px,15.4vw,226px) minmax(0,1fr);align-items:center;gap:clamp(16px,2vw,28px);padding:clamp(18px,2vw,28px) 0}.figs div+div{border-top:1.5px solid #16302a33}.figs dt{font:500 clamp(60px,6.1vw,90px)/1 var(--hf);letter-spacing:-.045em;color:var(--go);font-variant-numeric:lining-nums}.figs dd{font-size:clamp(18px,1.5vw,21px);line-height:1.35;font-weight:500;text-wrap:balance}
 .game{margin-top:var(--gap);padding:clamp(20px,3.4vw,52px);border-radius:28px;background:var(--mist)}
 .ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px}
 .ghead h3{font:500 clamp(32px,3.2vw,46px)/1.05 var(--hf);letter-spacing:-.035em}.ghead p{margin-top:8px;font-size:19px}#tally{font-weight:600;color:var(--ac)}
@@ -348,7 +344,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
 
 /* gentle motion, only when the visitor allows it */
 .live .up{opacity:0;translate:0 26px;transition:opacity .7s var(--ease),translate .7s var(--ease)}.live .up.seen{opacity:1;translate:0 0}
-.live .score .track i{width:0;transition:width .9s var(--ease) .3s}.live .score .track .up2{transition-delay:1.1s}.live .score.seen .track i{width:var(--w)}
+
 .live .years.up button{translate:0 60px;opacity:0;transition:translate .6s var(--ease) calc(var(--k,0)*.12s),opacity .5s calc(var(--k,0)*.12s),background .25s,color .25s,padding .3s var(--ease)}.live .years.seen button{translate:0 0;opacity:1}
 @media(prefers-reduced-motion:no-preference){.pop,.out p{animation:rise .4s var(--ease) calc(var(--k,0)*.2s) backwards}@keyframes rise{from{opacity:0;translate:0 12px}}
 .live .intro>*{animation:rise .8s var(--ease) calc(var(--i,0)*.09s) backwards}.live .hero .me{animation:come 1s var(--ease) .1s backwards}.live .nums dt::after{animation:sweep 8s var(--ease) calc(1.2s + var(--k,0)*.5s) infinite backwards}@keyframes sweep{0%{scale:0 1}14%,86%{scale:1 1;transform-origin:left}87%{transform-origin:right}100%{scale:0 1;transform-origin:right}}.live .picks .go{animation:nudge 1.1s ease-in-out calc(1.4s + var(--k,0)*.18s) 2}@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(4px)}}.live .award svg{animation:swing 6s ease-in-out infinite}@keyframes swing{0%,70%,100%{rotate:0deg}76%{rotate:9deg}84%{rotate:-7deg}92%{rotate:4deg}}@keyframes come{from{opacity:0;transform:translateY(34px)}}}
@@ -357,7 +353,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
 @media(min-width:1200px){.art{width:min(560px,100%);padding:32px}.art h4{font-size:23px;margin-bottom:16px}.art li{min-height:60px;font-size:19px}.art em{font-size:16px}.art .cols div{min-height:230px;padding:12px;font-size:17px}.art .cols p{padding:13px;font-size:16.5px}.art .bell{padding:16px 18px;font-size:19px}}
 /* smaller computers and tablets */
 @media(max-width:1160px){.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:480px}.picks button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:space-between;gap:10px 4px;min-height:92px;padding:11px;white-space:normal}.picks .i{width:24px;height:24px;align-self:center}.picks span{grid-area:2/1/3/3}.wall{grid-template-columns:repeat(6,minmax(0,1fr))}.week{grid-template-columns:minmax(0,1fr)}.days{height:120px}}
-@media(max-width:940px){.split,.gap,.asking,.contact,.score,.job,.bring,.stage{grid-template-columns:minmax(0,1fr)}.split{align-items:start}.figs{grid-column:auto}.stay{position:static}h2{max-width:18ch}
+@media(max-width:940px){.split,.gap,.asking,.contact,.score,.job,.bring,.stage{grid-template-columns:minmax(0,1fr)}.split{align-items:start}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}.figs div{grid-template-columns:minmax(0,1fr);align-content:start;gap:12px;padding:22px 0 0;border-top:1.5px solid #16302a33}.stay{position:static}h2{max-width:18ch}
 .card{grid-template-columns:minmax(0,1fr);height:auto}.tell{order:2;padding:var(--pad)}.no{margin-bottom:14px}.pic{height:58vw}.about ul{grid-template-columns:repeat(2,minmax(0,1fr))}.about{padding:0}
 .rail{grid-template-columns:repeat(3,minmax(0,1fr))}.trio{grid-template-columns:minmax(0,1fr)}.trio article{display:grid;grid-template-columns:60px minmax(0,1fr);column-gap:20px}.trio .pi{margin:0}.years button::after{right:12px;width:28px;height:28px}.years button::before{right:22px;top:31px;width:8px;height:8px}.years button{padding-inline:16px}.trio article>p,.trio .links{grid-column:2}
 .duet{grid-template-columns:minmax(0,1fr)}.duet .award{grid-template-columns:auto minmax(0,1fr);align-items:center}
@@ -376,7 +372,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
 .wall{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.wall li{min-height:98px;padding:10px 3px;gap:9px;font-size:14px;border-radius:12px}.wall :is(svg,img){width:28px;height:28px}}
 @media(max-width:560px){body{font-size:17px}.fields{grid-template-columns:minmax(0,1fr)}.card{border-radius:22px;min-height:0}.pic{height:66vw}.pic .shot{width:91%;margin-top:-34px}.pic .shot.duo{margin:0;height:88%}.look{right:12px;bottom:10px;min-height:44px}.win figcaption{height:28px}.win figcaption i{width:8px;height:8px}.win figcaption span{height:20px;font-size:12px;padding:0 10px 0 8px}
 .trio article>p,.trio .links{grid-column:1/3}.stage,.score,.game{border-radius:22px}.stage{padding:18px}.try{margin-inline:-6px}.rail{gap:8px}.rail button{min-height:92px;padding:12px;font-size:16px;border-radius:14px}.rail svg{width:26px;height:26px}.about ul{gap:9px 14px}
-.figs{grid-template-columns:minmax(0,1fr)}.figs div{padding-top:16px}.figs dt{min-width:112px}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{padding:6px 12px;line-height:1.25;text-align:left}.intro .row{gap:10px}.intro .row .btn{padding-inline:17px;font-size:16px}
+.figs{grid-template-columns:minmax(0,1fr)}.figs div{grid-template-columns:114px minmax(0,1fr);align-items:center;gap:20px;padding:16px 0}.figs div:last-child{padding-bottom:0}.figs dt{font-size:52px}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{padding:6px 12px;line-height:1.25;text-align:left}.intro .row{gap:10px}.intro .row .btn{padding-inline:17px;font-size:16px}
 .duet .award{align-items:start;gap:18px}.award svg{width:66px}.turns h3{font-size:18px!important;white-space:nowrap}.turns div{gap:4px}
 .swap thead{display:none}.swap,.swap tbody,.swap tr,.swap td{display:block;width:100%!important}.swap tr{margin-bottom:10px}.swap td{padding:14px 18px}.swap td:first-child{border-radius:14px 14px 0 0}.swap td:last-child{border-radius:0 0 14px 14px}
 .job dl div{grid-template-columns:minmax(0,1fr);gap:2px}.life>div{grid-template-columns:52px minmax(0,1fr);column-gap:16px}.life .pi{grid-row:1;width:52px;height:52px;padding:11px}.life h3{align-self:center}.life p{grid-column:1/3;margin-top:12px}
@@ -387,6 +383,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
 .quote blockquote{font-size:clamp(38px,11.4vw,56px)}}
 @media(max-width:420px){.picks button{font-size:14.5px;padding:10px 9px}}
 @media(max-width:372px){header{gap:10px}header .btn,#menu{padding-inline:14px}.picks{grid-template-columns:minmax(0,1fr)}.picks button{display:flex;min-height:50px;padding:6px 9px 6px 14px;font-size:16px}.picks span{flex:1}.hub button{font-size:14px;letter-spacing:-.02em;padding-inline:0}.rail button{font-size:15px;padding:10px 8px}.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.about ul{grid-template-columns:minmax(0,1fr)}.turns h3{font-size:16px!important}.turns span{min-width:42px}.turns div{gap:0}.years button,.years button:hover{grid-template-columns:68px minmax(0,1fr);column-gap:12px;padding-inline:14px 50px}.years b{font-size:30px}}
+@media(max-width:360px){.figs div{grid-template-columns:minmax(0,1fr);gap:8px}}
 </style>
 </head>
 <body>
@@ -474,11 +471,8 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
 <a class="seam" href="#testing"><span>Next</span><b>How I test AI</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
 <section class="in pad" id="testing">
   <div class="score">
-    <div><h2>I check if AI answers can be trusted</h2><p class="lead">I asked the AI 56 questions and marked every answer out of 5. The problems were fixed the same day, and the average went up.</p></div>
-    <div class="rise"><p>First try<strong>3.96</strong></p><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h12M13 7l5 5-5 5"/></svg><p class="now">After the fixes<strong>4.54</strong></p>
-      <div class="bars" aria-hidden="true"><div class="track"><i style="--x:0%;--w:79.2%"></i><i class="up2" style="--x:79.2%;--w:11.6%"></i></div><ol><li>0</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li></ol></div>
-    </div>
-    <dl class="figs"><div><dt>30+</dt><dd>ways of using the AI, tested</dd></div><div><dt>180+</dt><dd>ready-made business questions, tested</dd></div></dl>
+    <div><h2>I check if AI answers can be trusted</h2><p class="lead">I ask the AI a question, mark its answer and get the problems fixed. Then I ask again to make sure the answer is better.</p></div>
+    <dl class="figs"><div><dt>56</dt><dd>questions, marked before and after the fixes</dd></div><div><dt>30+</dt><dd>ways of using the AI, tested</dd></div><div><dt>180+</dt><dd>ready-made business questions, tested</dd></div></dl>
   </div>
   <div class="game" id="checks">
     <div class="ghead"><div><h3>What makes a good AI answer?</h3><p>You be the judge. Which answer would you release?</p></div><p id="tally" aria-live="polite"></p></div>
@@ -633,7 +627,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
     ['What is Kroolo?', 'An AI workspace for projects, documents, chat and company search. Rohit owns delivery for three of its products: Work Management, Enterprise Search and Mobile.', [['Products', '#work'], ['kroolo.com', 'https://kroolo.com']]],
     ['Has he run Scrum?', 'Yes. At Kroolo he leads the standups, manages all the sprints and acts as Scrum Master. He also runs QA, UAT and the deployment.', [['Process', '#process'], ['Experience', '#experience']]],
     ['Is he product or QA?', 'Both. He plans the roadmap and the backlog, and he sets the tests that each release has to pass.', [['Process', '#process'], ['Experience', '#experience']]],
-    ['How does he test the AI?', 'He asks it questions and marks every answer out of 5. After one day of fixes, the average for 56 questions rose from 3.96 to 4.54.', [['How I test AI', '#testing'], ['What makes a good answer', '#checks']]]
+    ['How does he test the AI?', 'He asks it questions, marks every answer, gets the problems fixed and then asks again. He has tested 30+ ways of using the AI and 180+ ready-made business questions.', [['How I test AI', '#testing'], ['What makes a good answer', '#checks']]]
   ];
   $('faq').innerHTML = asks.map((a, i) => `<details name="faq"${i ? '' : ' open'}><summary>${a[0]}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary><p>${a[1]}</p><div>${a[2].map(x => `<a href="${x[1]}"${x[1][0] === '#' ? '' : ' target="_blank" rel="noopener"'}>${x[0]}</a>`).join('')}</div></details>`).join('');
 
