@@ -918,7 +918,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#163
       x.classList.add('seen'); x.querySelectorAll('[data-n]').forEach(count);
     }); };
     ['.nums dt', '.picks .go', '.years button'].forEach(q => all(q).forEach((x, i) => x.style.setProperty('--k', i)));
-    all('.nums dl,#work h2,.card,#projects h2,.trio>*,.split,.rail,.stage,.six>*,.stay,.score,.game,.gap>*,.quote,.duet>*,#experience>h2,.years,.job:not([hidden]),.life>*,#tools h2,.filters,.wall,.asking>*,.contact>*').forEach(x => { if (x.getBoundingClientRect().top > innerHeight * .9 || x.matches('.nums dl')) { if (!x.matches('.nums dl')) x.classList.add('up'); wait.push(x); } });
+    all('.nums dl,#work h2,#projects h2,.trio>*,.split,.rail,.stage,.six>*,.stay,.score,.game,.gap>*,.quote,.duet>*,#experience>h2,.years,.job:not([hidden]),.life>*,#tools h2,.filters,.wall,.asking>*,.contact>*').forEach(x => { if (x.getBoundingClientRect().top > innerHeight * .9 || x.matches('.nums dl')) { if (!x.matches('.nums dl')) x.classList.add('up'); wait.push(x); } });
     addEventListener('scroll', show, { passive: true }); addEventListener('resize', show); setTimeout(show, 60);
   }
 }
