@@ -210,6 +210,21 @@ header .btn{min-height:44px;font-size:16px;padding-inline:18px}
 .list dt{font-weight:600;font-size:21px;line-height:1.25;letter-spacing:-.02em}
 .list dd{max-width:70ch;color:var(--soft)}
 .kit>div{grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr)}
+.gap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,6vw,92px);align-items:center}
+.gap h2{font-size:clamp(33px,3.5vw,50px)}
+.gap h3{margin-top:28px;font-size:21px}
+.gap p{margin-top:6px;max-width:46ch;color:var(--soft)}
+.gap a{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;font-weight:600;color:var(--mark)}
+.swap{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0 8px;text-align:left}
+.swap th{padding:0 20px 4px;font-weight:600;font-size:17px}
+.swap td{padding:15px 20px;font-weight:600;line-height:1.3;vertical-align:middle}
+.swap td:first-child{background:var(--bg);border-radius:14px 0 0 14px}
+.swap td:last-child{background:#0f6b6b;color:#fff;border-radius:0 14px 14px 0}
+.swap small{display:block;margin-bottom:2px;font-size:14px;font-weight:500;color:var(--soft)}
+.swap span{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:center}
+.swap svg{width:24px;height:24px;padding:3px;border-radius:7px;background:#9fe3d8;color:#0b2226}
+@media(max-width:960px){.gap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.swap th{padding-inline:12px}.swap td{padding:13px 12px;font-size:16px}.swap span{grid-template-columns:minmax(0,1fr)}.swap svg{display:none}}
 .tags{margin:0}
 .tags li{background:#9fe3d8;color:#0b2226;font-weight:600}
 @media(max-width:860px){.list>div,.kit>div{grid-template-columns:minmax(0,1fr)}.kit .tags{margin-top:8px}}
@@ -327,6 +342,28 @@ footer p{display:flex;align-items:center}
   <p class="note">Drawings, not product screenshots.</p>
 </section>
 
+<section class="band tint" id="gap">
+  <div class="gap">
+    <div>
+      <h2>Closing the gap with Jira and Confluence</h2>
+      <h3>The problem</h3><p>Teams moving to Kroolo from Atlassian expect to find what they already rely on.</p>
+      <h3>My part</h3><p>I have used Jira and Confluence extensively for testing. I worked with the Kroolo team to find what was missing and get it released.</p>
+      <a href="https://kroolo.com/compare/kroolo-vs-jira" target="_blank" rel="noopener">See Kroolo’s own Jira comparison</a>
+    </div>
+    <table class="swap">
+      <thead><tr><th scope="col">What teams know</th><th scope="col">Now in Kroolo</th></tr></thead>
+      <tbody>
+        <tr><td><small>Jira</small>Epics and sprints</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Epics, sprints and retrospectives</span></td></tr>
+        <tr><td><small>Jira</small>Burndown charts</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Burndown chart for sprint progress</span></td></tr>
+        <tr><td><small>Jira</small>Timeline</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Timeline and Gantt views</span></td></tr>
+        <tr><td><small>Jira</small>Automation rules</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom automations in projects</span></td></tr>
+        <tr><td><small>Confluence</small>Pages and folders</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Docs with folders and Confluence import</span></td></tr>
+        <tr><td><small>Jira</small>Years of existing work</td><td><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.4 3.4L15 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Two-way Jira sync, so teams can move gradually</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
 <section class="band deep" id="testing">
   <h2>Same-day fixes took 56 AI prompts from 3.96 to 4.54 out of 5</h2>
   <p class="lead">This is what a QA background adds to product work. I score AI answers from 1 to 5, read the API and token stream behind them, and test again after each fix.</p>
@@ -400,7 +437,7 @@ footer p{display:flex;align-items:center}
   <h2>Tools I work with</h2>
   <div class="list kit">
     <div><h3>Automating the routine</h3><p>Reading requirements, finding edge cases and building QA reports.</p><ul class="tags"><li>Claude Code</li><li>Claude Cowork</li><li>MCP</li></ul></div>
-    <div><h3>Testing every release</h3><p>End-to-end regression suites that cut down manual runs.</p><ul class="tags"><li>Momentic.ai</li><li>Testsigma</li></ul></div>
+    <div><h3>Testing every release</h3><p>Everyday testing work, plus end-to-end regression suites that cut down manual runs.</p><ul class="tags"><li>Jira</li><li>Confluence</li><li>Momentic.ai</li><li>Testsigma</li></ul></div>
     <div><h3>Designing the product</h3><p>Workflows, state transitions and acceptance criteria.</p><ul class="tags"><li>Figma</li><li>Vercel</li></ul></div>
     <div><h3>Comparing AI models</h3><p>Benchmarking answers across models, scored from 1 to 5.</p><ul class="tags"><li>Claude Sonnet</li><li>GPT</li><li>Gemini</li><li>GLM</li><li>OpenRouter</li></ul></div>
   </div>
@@ -445,7 +482,7 @@ footer p{display:flex;align-items:center}
     ['What has he shipped?', 'He has managed 50+ features and 20+ integrations in Kroolo Work Management, from first requirement to release. He designed the Sprint module, Workflow Automation, and Chats and Direct Messages end to end.', [['From scratch to release', '#shipped'], ['Experience', '#experience']]],
     ['How does he check AI quality?', 'He scores answers from 1 to 5, reads the API and token stream behind them, and tests again after each fix. One round of same-day fixes took 56 prompts from 3.96 to 4.54.', [['AI quality', '#testing']]],
     ['Is he product or QA?', 'Both. He leads roadmaps, backlogs and sprint planning, and owns delivery for three Kroolo products. He also sets the test plan, smoke gate and regression run that each release has to pass.', [['Process', '#process'], ['Experience', '#experience']]],
-    ['Which tools does he use?', 'Claude Code, Claude Cowork and MCP for requirements and QA reports. Momentic.ai and Testsigma for regression. Figma for product design.', [['Tools', '#tools']]],
+    ['Which tools does he use?', 'Jira and Confluence for testing, which he has used extensively. Claude Code, Claude Cowork and MCP for requirements and QA reports. Momentic.ai and Testsigma for regression. Figma for product design.', [['Tools', '#tools'], ['Jira and Confluence', '#gap']]],
     ['When can he start?', 'I could not find a source for that on this page, so I will not guess. Rohit can tell you himself.', [['Contact Rohit', '#contact']]]
   ];
   $('qs').innerHTML = asks.map(a => `<button>${a[0]}</button>`).join('');
