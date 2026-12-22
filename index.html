@@ -211,6 +211,15 @@ header .btn{min-height:44px;font-size:16px;padding-inline:18px}
 .list dt{font-weight:600;font-size:21px;line-height:1.25;letter-spacing:-.02em}
 .list dd{max-width:70ch;color:var(--soft)}
 .kit>div{grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr)}
+.tag{font-size:clamp(21px,1.8vw,26px);letter-spacing:-.02em;line-height:1.25;max-width:none}
+.quote{margin:22px 0 0}
+.quote blockquote{margin:0;font-size:clamp(36px,5.4vw,80px);font-weight:600;line-height:1.04;letter-spacing:-.042em;max-width:17ch;text-indent:-.42em;text-wrap:balance}
+.quote figcaption{margin-top:26px;font-size:18px;line-height:1.5;color:var(--soft)}
+.quote a,.award a{display:inline-block;padding-block:9px;font-weight:600;color:var(--mark)}
+.award{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:center;margin-top:clamp(36px,4.5vw,60px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.award svg{width:56px;height:56px;color:var(--mark)}
+.award h3{font-size:23px}
+.award p{margin-top:2px;font-size:17px;line-height:1.5;color:var(--soft)}
 .gap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,6vw,92px);align-items:center}
 .gap h2{font-size:clamp(33px,3.5vw,50px)}
 .gap h3{margin-top:28px;font-size:21px}
@@ -343,6 +352,15 @@ footer p{display:flex;align-items:center}
   <p class="note">Drawings, not product screenshots.</p>
 </section>
 
+<section class="band deep" id="praise">
+  <h2 class="tag">Kroolo on working with me</h2>
+  <figure class="quote">
+    <blockquote>“still the one thinking 10 updates ahead of the roadmap”</blockquote>
+    <figcaption>Kroolo’s company page on LinkedIn, May 2026. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7460281010094755840/" target="_blank" rel="noopener">Read the full post</a></figcaption>
+  </figure>
+  <div class="award"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M16 27l-5 16 13-6 13 6-5-16"/><circle cx="24" cy="18" r="13"/><path d="M18.5 18.5l4 4 7.5-8" stroke-linecap="round"/></svg><div><h3>Above and Beyond Award</h3><p>Given to me by Kroolo in May 2025. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7326203956626436096/" target="_blank" rel="noopener">See the award post</a></p></div></div>
+</section>
+
 <section class="band tint" id="gap">
   <div class="gap">
     <div>
@@ -446,12 +464,12 @@ footer p{display:flex;align-items:center}
 
 <section class="band" id="about">
   <h2>Hajipur to Jaipur, by way of Kota</h2>
-  <p class="lead">Three cities, two degrees and two jobs. Every move taught me to stay adaptable when plans shift.</p>
+  <p class="lead">Three cities and two degrees. Every move taught me to stay adaptable when plans shift.</p>
   <div class="about">
     <div><h3>My path</h3><ol class="path">
       <li><span>Growing up</span><div><h4>Hajipur, Bihar</h4><p>Home taught me resourcefulness, community ties and practical problem solving.</p></div></li>
       <li><span>2021 and 2023</span><div><h4>Kota, Rajasthan</h4><p>B.Tech., then an MBA in Information Technology, both at Rajasthan Technical University.</p></div></li>
-      <li><span>July 2023</span><div><h4>Jaipur, Gohashinclude</h4><p>First job, as a quality analyst.</p></div></li>
+      <li><span>July 2023</span><div><h4>Jaipur, Gohashinclude</h4><p>Quality analyst, working on Kroolo with its engineers.</p></div></li>
       <li><span>July 2024 to now</span><div><h4>Jaipur, Kroolo Labs</h4><p>Product owner and senior QA engineer on an AI-native WorkOS platform.</p></div></li>
     </ol></div>
     <div><h3>How I work</h3><ul>
