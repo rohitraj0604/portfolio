@@ -317,7 +317,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .reach h2{font-size:clamp(40px,5.2vw,76px);max-width:9ch}.reach :focus-visible{outline-color:#fff}.letter :focus-visible{outline-color:var(--pink)}
 .ways{margin-top:28px}.ways li{display:flex;align-items:center;justify-content:space-between;gap:4px 16px;min-height:78px;padding:8px 0;border-top:1.5px solid #ffffff80}.ways small{font-size:16px;font-weight:400}.ways small{display:block}.mail,.ways b{font-weight:600;font-size:20px;line-height:1.35;overflow-wrap:anywhere}.ways b{display:flex;align-items:center}.ways b .mk{padding:0;fill:#fff}.ways .btn{flex:none;min-height:44px;min-width:116px;padding:4px 16px;font-size:16px;border-color:#fff}.ways .btn:hover{border-color:var(--ink)}
 .letter{display:grid;padding:var(--card);background:#fff;color:var(--ink);box-shadow:var(--sh) var(--sh) 0 #2a103366}.letter>*{grid-area:1/1;transition:opacity .3s,visibility .3s}.letter h3{font-size:clamp(26px,2.2vw,32px);line-height:1.1;letter-spacing:-.025em}
-.write{display:grid;gap:18px}.fld{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline}.fld label{font-weight:600;font-size:17px}.fld small{justify-self:end;color:#b0134f;font-weight:600;font-size:15px}.fld :is(input,textarea){grid-column:1/-1;width:100%;min-height:54px;padding:12px 16px;border:1.5px solid #8a7394;border-radius:10px;background:#fff;font-size:18px;line-height:1.45;transition:border-color .2s,box-shadow .2s}.fld textarea{min-height:150px;resize:vertical;display:block}.fld :is(input,textarea):hover{border-color:var(--ink)}.fld :is(input,textarea):focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 3px #c91a6c33}.fld [aria-invalid=true]{border-color:#b0134f}
+.write{display:grid;gap:18px}.fld{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline}.fld label{font-weight:600;font-size:17px}.fld small{justify-self:end;color:#b0134f;font-weight:600;font-size:15px}.fld :is(input,textarea){grid-column:1/-1;width:100%;min-height:54px;padding:12px 16px;border:1.5px solid #8a7394;border-radius:10px;background:#fff;font-size:18px;line-height:1.45;transition:border-color .2s,box-shadow .2s}#sent:empty{position:absolute}.fld textarea{min-height:150px;resize:vertical;display:block}.fld :is(input,textarea):hover{border-color:var(--ink)}.fld :is(input,textarea):focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 3px #c91a6c33}.fld [aria-invalid=true]{border-color:#b0134f}
 .write .btn{min-height:56px;font-size:18px}.write .btn:disabled{opacity:.7;cursor:progress;translate:none;box-shadow:none}.write .note a{color:var(--link);font-weight:600;text-underline-offset:3px}.letter{position:relative}.trap{position:absolute;left:0;bottom:0;width:1px;height:1px;padding:0;border:0;opacity:0;pointer-events:none}
 .thanks{visibility:hidden;opacity:0;align-self:center;display:grid;justify-items:start;gap:14px;outline:0}.thanks svg{width:58px;height:58px;padding:12px;background:var(--amber)}.thanks p{font-size:19px;line-height:1.45;overflow-wrap:anywhere}.done .write{visibility:hidden;opacity:0}.done .thanks{visibility:visible;opacity:1}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding:16px var(--side);background:var(--ink);color:#fff;font-size:17px}footer .more{color:#fff}
@@ -559,7 +559,7 @@ dialog{width:min(1280px,95vw);max-width:none;max-height:94svh;margin:auto;border
 
 <section id="projects">
   <div class="in pad">
-    <div class="split"><h2>Other projects</h2><p class="lead">Apps and websites outside my Kroolo work.</p></div>
+    <h2>Other projects</h2>
     <div class="trio">
       <article><em class="brandpic big" style="--i:var(--lj)" aria-hidden="true"></em><div><h3>Jyotara</h3><ul class="kind"><li>Mobile app</li><li>Website</li></ul></div><p>Astrology app and website that shows how it reaches each answer, with daily readings, festival dates for your own city and a free birth chart. I tested it end to end: user and admin roles, functions, design and performance.</p><div class="links"><a class="more" href="https://play.google.com/store/apps/details?id=com.jyotara.app" target="_blank" rel="noopener"><svg class="mk" viewBox="0 0 24 24" fill="#0b8a56" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a><a class="more" href="https://jyotara.com/" target="_blank" rel="noopener">Jyotara.com</a></div></article>
       <article><em class="brandpic big" style="--i:var(--la)" aria-hidden="true"></em><div><h3>Al Amri Express</h3><ul class="kind"><li>Mobile app</li><li>Admin panel</li></ul></div><p>Online groceries, delivered in Oman. I tested the customer app and the admin panel, through the full order.</p><div class="links"><a class="more" href="https://play.google.com/store/apps/details?id=com.al_amriexpress" target="_blank" rel="noopener"><svg class="mk" viewBox="0 0 24 24" fill="#0b8a56" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>See it on Google Play</a></div></article>
@@ -606,7 +606,7 @@ dialog{width:min(1280px,95vw);max-width:none;max-height:94svh;margin:auto;border
         <p class="fld"><label for="words">Message</label><small id="words-e"></small><textarea id="words" name="message" rows="5" maxlength="3000" aria-describedby="words-e" required></textarea></p>
         <input class="trap" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" id="send">Send message</button>
-        <p class="note" id="sent" role="status">FormSubmit, a form service, passes your message to my inbox.</p>
+        <p class="note" id="sent" role="status"></p>
       </div>
       <div class="thanks" id="thanks" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg><h3></h3><p></p><button type="button" class="btn alt" id="again">Write another message</button></div>
     </form>
@@ -1027,14 +1027,13 @@ dialog{width:min(1280px,95vw);max-width:none;max-height:94svh;margin:auto;border
   const to = 'raj422442@gmail.com', reach = $('reach'), boxes = ['who', 'addr', 'words'].map($);
   const wrong = b => { const t = b.value.trim(); return !t ? ['Please add your name', 'Please add your email', 'Please write a message'][boxes.indexOf(b)] : b.id === 'addr' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(t) ? 'Please check this email' : ''; };
   const mind = b => { const t = wrong(b); $(b.id + '-e').textContent = t; b.setAttribute('aria-invalid', !!t); return t; };
-  const calmNote = $('sent').textContent;
   boxes.forEach(b => b.oninput = () => { if (b.getAttribute('aria-invalid') === 'true') mind(b); });
   reach.onsubmit = async e => {
     e.preventDefault();
     const bad = boxes.filter(mind)[0]; if (bad) return bad.focus();
     if ($('send').disabled) return;
     const d = Object.fromEntries(new FormData(reach)), enc = encodeURIComponent, sub = 'Portfolio message from ' + d.name.trim(), text = `${d.message}\n\n${d.name}\n${d.email}`; let ok = false;
-    $('send').disabled = true; $('send').textContent = 'Sending…'; $('sent').textContent = calmNote;
+    $('send').disabled = true; $('send').textContent = 'Sending…'; $('sent').textContent = '';
     try {
       const r = await fetch('https://formsubmit.co/ajax/' + to, { method: 'POST', signal: AbortSignal.timeout(30000), headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ ...d, _subject: sub, _template: 'table' }) });
       ok = r.ok && String((await r.json()).success) === 'true';
@@ -1143,7 +1142,7 @@ dialog{width:min(1280px,95vw);max-width:none;max-height:94svh;margin:auto;border
     new IntersectionObserver((l, o) => { if (l.some(e => e.isIntersecting)) { o.disconnect(); document.querySelector('.quote').classList.add('lit'); } }, { threshold: .5 }).observe(document.querySelector('.quote'));
     // Sections fade in once, starting just before they come into view, so there is never an empty gap. Anything already passed counts as seen
     const soft = new IntersectionObserver((l, o) => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); o.unobserve(e.target); } }), { rootMargin: '99999px 0px 140px 0px' });
-    all('#work .split,.pick3,.shelf,.best>*,.tale>*,.mock,#try,#shops,.desk,.gap>*,.climb,.why0,.game,#experience .split,.chart,.life,#projects .split,.trio,#skills .split,.six,.kit h2,.kinds,.asking>*,.contact>*').forEach(x => { if (x.getBoundingClientRect().top > innerHeight) { x.classList.add('up'); soft.observe(x); } });
+    all('#work .split,.pick3,.shelf,.best>*,.tale>*,.mock,#try,#shops,.desk,.gap>*,.climb,.why0,.game,#experience .split,.chart,.life,#projects h2,.trio,#skills .split,.six,.kit h2,.kinds,.asking>*,.contact>*').forEach(x => { if (x.getBoundingClientRect().top > innerHeight) { x.classList.add('up'); soft.observe(x); } });
   }
 }
 </script>
